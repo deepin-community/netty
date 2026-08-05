@@ -11,7 +11,7 @@ License: Apache-2.0
 
 Files: common/src/main/java/io/netty/util/internal/ThreadLocalRandom.java
 Copyright: 2009, Red Hat Inc.
-Comments:
+Comment:
  Written by Doug Lea with assistance from members of JCP JSR-166
  Expert Group and released to the public domain, as explained at
  http://creativecommons.org/licenses/publicdomain
@@ -19,7 +19,7 @@ License: Apache-2.0
 
 Files: codec/src/main/java/io/netty/handler/codec/base64/*
 Copyright: 2009, Red Hat Inc.
-Comments:
+Comment:
  Written by Robert Harder and released to the public domain, as explained at
  http://creativecommons.org/licenses/publicdomain
 License: Apache-2.0
@@ -28,7 +28,7 @@ Files: codec-http2/src/main/java/io/netty/handler/codec/http2/Hpack*
        codec-http2/src/test/java/io/netty/handler/codec/http2/Hpack*
        codec-http2/src/test/java/io/netty/handler/codec/http2/TestHeaderListener.java
 Copyright: 2014, Twitter, Inc.
-Comments:
+Comment:
  Copied from the Twitter HPACK library (https://github.com/twitter/hpack)
 License: Apache-2.0
 
@@ -40,9 +40,9 @@ Files: common/src/main/java/io/netty/util/internal/logging/CommonsLogger.java
        common/src/main/java/io/netty/util/internal/logging/MessageFormatter.java
        common/src/test/java/io/netty/util/internal/logging/MessageFormatterTest.java
 Copyright: 2004-2011, QOS.ch
-Comments:
+Comment:
  Copied from the SLF4J project
-License: MIT
+License: Expat
  Permission is hereby granted, free of charge, to any person
  obtaining a copy of this software and associated documentation
  files (the "Software"), to deal in the Software without
@@ -65,9 +65,9 @@ License: MIT
 
 Files: codec-http/src/main/java/io/netty/handler/codec/http/websocketx/Utf8Validator.java
 Copyright: 2008-2009, Bjoern Hoehrmann
-Comments:
+Comment:
  Adaptation of http://bjoern.hoehrmann.de/utf-8/decoder/dfa/
-License: MIT-utf8-decoder
+License: Expat-utf8-decoder
  Permission is hereby granted, free of charge, to any person obtaining a copy of this software
  and associated documentation files (the "Software"), to deal in the Software without restriction,
  including without limitation the rights to use, copy, modify, merge, publish, distribute,
@@ -127,8 +127,8 @@ License: BSD-3-clause
 Files: debian/*
 Copyright: 2009, Thierry Carrez <thierry.carrez@ubuntu.com>
            2011, Damien Raude-Morvan <drazzib@debian.org>
-           2015-2018, Emmanuel Bourg <ebourg@apache.org>
-           2016-2017, tony mancill <tmancill@debian.org>
+           2015-2022, Emmanuel Bourg <ebourg@apache.org>
+           2016-2022, tony mancill <tmancill@debian.org>
 License: Apache-2.0
 
 License: Apache-2.0

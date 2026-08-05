@@ -1,3 +1,114 @@
+netty (1:4.1.48-10+deb13u1) trixie-security; urgency=high
+
+  * Team upload
+  * Fix CVE-2025-55163 (Closes: #1111105)
+    Netty is vulnerable to MadeYouReset DDoS.
+    This is a logical vulnerability in the HTTP/2 protocol,
+    that uses malformed HTTP/2 control frames in order to break
+    the max concurrent streams limit, which results in resource
+    exhaustion and distributed denial of service.
+  * Fix CVE-2025-58056 (Closes: #1113994)
+    when supplied with specially crafted input, BrotliDecoder and
+    certain other decompression decoders will allocate a large
+    number of reachable byte buffers, which can lead to
+    denial of service. BrotliDecoder.decompress has
+    no limit in how often it calls pull, decompressing
+    data 64K bytes at a time. The buffers are saved in
+    the output list, and remain reachable until OOM is hit.
+  * Fix CVE-2025-58057:
+    When supplied with specially crafted input, BrotliDecoder
+    and certain other decompression decoders will allocate
+    a large number of reachable byte buffers, which can lead
+    to denial of service. BrotliDecoder.decompress has no limit
+    in how often it calls pull, decompressing data 64K bytes at
+    a time. The buffers are saved in the output list, and remain
+    reachable until OOM is hit.
+    (Closes: #1113994)
+  * Fix CVE-2025-59419 (Closes: #1118282)
+    SMTP Command Injection Vulnerability Allowing Email Forgery
+    An SMTP Command Injection (CRLF Injection) vulnerability
+    in Netty's SMTP codec allows a remote attacker who can control
+    SMTP command parameters (e.g., an email recipient)
+    to forge arbitrary emails from the trusted server.
+    This bypasses standard email authentication and can
+    be used to impersonate executives and forge high-stakes
+    corporate communications.
+  * Fix CVE-2025-67735 (Closes: #1123606)
+    `io.netty.handler.codec.http.HttpRequestEncoder`
+    has a CRLF injection with the request URI when constructing
+    a request. This leads to request smuggling when
+    `HttpRequestEncoder` is used without proper sanitization
+    of the URI. Any application / framework using `HttpRequestEncoder`
+    can be subject to be abused to perform request smuggling using
+    CRLF injection
+
+ -- Bastien Roucariès <rouca@debian.org>  Mon, 09 Feb 2026 11:26:12 +0100
+
+netty (1:4.1.48-10) unstable; urgency=high
+
+  * Team upload.
+  * Fix CVE-2024-29025:
+    Julien Viet discovered that Netty, a Java NIO client/server socket
+    framework, was vulnerable to allocation of resources without limits or
+    throttling due to the accumulation of data in the HttpPostRequestDecoder.
+    This would allow an attacker to cause a denial of service.
+    Thanks to Salvatore Bonaccorso for the report. (Closes: #1068110)
+
+ -- Markus Koschany <apo@debian.org>  Sun, 12 May 2024 21:20:10 +0200
+
+netty (1:4.1.48-9) unstable; urgency=medium
+
+  * Team upload.
+  * d/p/22-java-21.patch: apply upstream Java 21 compatibility patch
+    (Closes: #1053066).
+
+ -- Vladimir Petko <vladimir.petko@canonical.com>  Tue, 28 Nov 2023 08:30:44 +1300
+
+netty (1:4.1.48-8) unstable; urgency=medium
+
+  * Team upload.
+  * Fix CVE-2023-34462: (Closes: #1038947)
+    Guard against high memory usage when parsing ClientHello messages.
+  * Fix CVE-2023-44487: (Closes: #1054234)
+    The HTTP/2 protocol allows a denial of service (server resource
+    consumption) because request cancellation can reset many streams quickly.
+
+ -- Markus Koschany <apo@debian.org>  Sun, 05 Nov 2023 21:07:13 +0100
+
+netty (1:4.1.48-7) unstable; urgency=medium
+
+  * Team upload
+  * Raising Standards version to 4.6.2 (no change)
+  * Build-depending on log4j1.2-java (Closes: #1028805)
+  * Removing unneeded versioned build-dependencies
+  * Fixing debian/copyright syntax:
+    - Comments field name turned into Comment
+    - MIT license name turned into Expat
+  * Honouring filenamemangle in d/watch
+  * Update lintian override info format in d/libnetty-java.lintian-overrides
+  * Use secure URI in Homepage field.
+  * Set upstream metadata fields: Bug-Database, Bug-Submit, Repository-Browse.
+
+ -- Pierre Gruet <pgt@debian.org>  Sun, 22 Jan 2023 17:43:44 +0100
+
+netty (1:4.1.48-6) unstable; urgency=high
+
+  * Team upload.
+  * Fix CVE-2021-37136, CVE-2021-37137, CVE-2021-43797, CVE-2022-41881,
+    and CVE-2022-41915. Several out-of-memory, stack overflow or HTTP request
+    smuggling vulnerabilities have been discovered in Netty which may allow
+    attackers to cause a denial of service or bypass restrictions when used as
+    a proxy. (Closes: #1027180, #1014769, #1001437)
+
+ -- Markus Koschany <apo@debian.org>  Sun, 01 Jan 2023 19:17:21 +0100
+
+netty (1:4.1.48-5) unstable; urgency=medium
+
+  * Team upload.
+  * Fix FTBFS on Java 17 (Closes: #1011135)
+
+ -- tony mancill <tmancill@debian.org>  Wed, 25 May 2022 22:09:22 -0700
+
 netty (1:4.1.48-4) unstable; urgency=high
 
   * Team upload.
