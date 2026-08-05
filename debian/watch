@@ -1,3 +1,4 @@
 version=4
-opts="repack,compression=xz" \
+opts="repack, compression=xz, \
+ filenamemangle=s%.*/netty-([\d\.]+).Final%@PACKAGE@-$1%" \
     https://github.com/netty/netty/tags .*/netty-([\d\.]+).Final.tar.gz

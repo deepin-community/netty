@@ -8,7 +8,7 @@ Uploaders:
  Kyo Lee <kyo.lee@eucalyptus.com>
 Build-Depends:
  ant,
- ant-contrib (>= 1.0~b3+svn177-8~),
+ ant-contrib,
  debhelper-compat (= 13),
  default-jdk,
  groovy,
@@ -17,8 +17,9 @@ Build-Depends:
  libcompress-lzf-java,
  libgoogle-gson-java,
  libjavassist-java,
- libjctools-java (>= 2.0),
+ libjctools-java,
  libjzlib-java,
+ liblog4j1.2-java,
  liblog4j2-java,
  libmaven-antrun-plugin-java,
  libmaven-bundle-plugin-java,
@@ -28,11 +29,11 @@ Build-Depends:
  libnetty-tcnative-java (>= 2.0.28),
  libprotobuf-java,
  libxz-java,
- maven-debian-helper (>= 1.5)
-Standards-Version: 4.5.1
+ maven-debian-helper
+Standards-Version: 4.6.2
 Vcs-Git: https://salsa.debian.org/java-team/netty.git
 Vcs-Browser: https://salsa.debian.org/java-team/netty
-Homepage: http://netty.io/
+Homepage: https://netty.io/
 Rules-Requires-Root: no
 
 Package: libnetty-java
